@@ -1,0 +1,18 @@
+Reading packets, please wait...
+Opening tmp/hs/Mujtaba-D8:32:14:AA:CF:C0-01.cap
+[0KRead 5112 packets.
+
+Reading packets, please wait...
+Opening tmp/hs/Mujtaba-D8:32:14:AA:CF:C0-01.cap
+[0KRead 5112 packets.
+
+1 potential targets
+
+[2J[2;32HAircrack-ng 1.7 [3;0H[0J[4;7H[00:00:00] 1/1 keys tested (38.01 k/s) [6;7HTime left: --
+[8;24HCurrent passphrase:                            
+[11;7HMaster Key     : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [48D[1B00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [14;7HTransient Key  : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+[23C00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+[23C00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+[23C00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [19;7HEAPOL HMAC     : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+[8;33H[2KKEY NOT FOUND
+[22;0H

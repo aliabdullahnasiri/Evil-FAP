@@ -1,0 +1,287 @@
+@font-face {
+  font-family: icomoon;
+  src: url(/static/tenda/fonts/icomoon.eot?16ldpc);
+  src:
+    url(/static/tenda/fonts/icomoon.eot?16ldpc#iefix)
+      format("embedded-opentype"),
+    url(/static/tenda/fonts/icomoon.ttf?16ldpc) format("truetype"),
+    url(/static/tenda/fonts/icomoon.woff?16ldpc) format("woff"),
+    url(/static/tenda/fonts/icomoon.svg?16ldpc#icomoon) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+[class*=" icon-"],
+[class^="icon-"] {
+  font-family: icomoon !important;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-user-manage:before {
+  content: "\e914";
+}
+.icon-net1:before {
+  content: "\e913";
+}
+.icon-parent-control:before {
+  content: "\e911";
+}
+.icon-wifiExtend:before {
+  color: #7ed321;
+  margin-left: 15px;
+  content: "\e904";
+}
+.icon-success:before {
+  content: "\e910";
+}
+.icon-net:before {
+  content: "\e90f";
+}
+.icon-eye-open:before {
+  content: "\e90d";
+}
+.icon-eye-close:before {
+  content: "\e90e";
+}
+.icon-add:before {
+  content: "\e90b";
+}
+.icon-del:before {
+  content: "\e90c";
+}
+.icon-speed:before {
+  content: "\e908";
+}
+.icon-setting:before {
+  content: "\e909";
+}
+.icon-adv:before {
+  content: "\e90a";
+}
+.icon-signal:before {
+  content: "\e907";
+}
+.icon-download:before {
+  content: "\e011";
+}
+.icon-upload:before {
+  content: "\e012";
+}
+.icon-check-circled:before {
+  content: "\e600";
+}
+.icon-parental:before {
+  content: "\e601";
+}
+.icon-repeater:before {
+  content: "\e602";
+}
+.icon-warn-circled:before {
+  content: "\e603";
+}
+.icon-wired:before {
+  content: "\e604";
+}
+.icon-advanced:before {
+  content: "\e605";
+}
+.icon-attention:before {
+  content: "\e606";
+}
+.icon-device:before {
+  content: "\e607";
+}
+.icon-download-bold:before {
+  content: "\e608";
+}
+.icon-edit:before {
+  content: "\e609";
+}
+.icon-facebook:before {
+  content: "\e60a";
+}
+.icon-help-circled:before {
+  content: "\e60b";
+}
+.icon-internet:before {
+  content: "\e60c";
+}
+.icon-internet-thin:before {
+  content: "\e60d";
+}
+.icon-IPv6:before {
+  content: "\e60e";
+}
+.icon-lang:before {
+  content: "\e60f";
+}
+.icon-lock:before {
+  content: "\e610";
+}
+.icon-minus-circled:before {
+  content: "\e611";
+}
+.icon-netSpeed:before {
+  content: "\e612";
+}
+.icon-plus-circled:before {
+  content: "\e613";
+}
+.icon-refresh:before {
+  content: "\e614";
+}
+.icon-router:before {
+  content: "\e615";
+}
+.icon-router-thin:before {
+  content: "\e616";
+}
+.icon-system:before {
+  content: "\e617";
+}
+.icon-toggle-off:before {
+  content: "\e618";
+}
+.icon-toggle-on:before {
+  content: "\e619";
+}
+.icon-twitter:before {
+  content: "\e61a";
+}
+.icon-upload-bold:before {
+  content: "\e61b";
+}
+.icon-user:before {
+  content: "\e61c";
+}
+.icon-users:before {
+  content: "\e61d";
+}
+.icon-wechat:before {
+  content: "\e61e";
+}
+.icon-weibo:before {
+  content: "\e61f";
+}
+.icon-wireless:before {
+  content: "\e621";
+}
+.icon-caret:before {
+  content: "\e622";
+}
+.icon-point:before {
+  content: "\e623";
+}
+.icon-loading:before {
+  content: "\e900";
+}
+.icon-router-two:before {
+  content: "\e901";
+}
+.icon-wisp:before {
+  content: "\e902";
+}
+.icon-devices:before {
+  content: "\e903";
+}
+.icon-net-two:before {
+  content: "\e912";
+}
+.icon-up-cloud:before {
+  content: "\e905";
+}
+.icon-router-three:before {
+  content: "\e906";
+}
+.icon-up-circular:before {
+  content: "\e915";
+}
+.icon-down-circular:before {
+  content: "\e916";
+}
+
+body {
+  font-family: Arial, Helvetica, "Helvetica Neue", sans-serif;
+  font-size: 12px;
+  background-color: #ececec !important;
+  background-repeat: repeat-x;
+  background-position: center top;
+  margin: 0px;
+  background-attachment: fixed;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+form ul {
+  list-style: none !important;
+  padding: 0;
+}
+
+input[type="submit"],
+a.btn {
+  width: 100%;
+  padding: 10px;
+  background: #58bf14;
+  color: white !important;
+  font-weight: bolder;
+}
+
+.text-red {
+  color: red;
+}
+
+.btn.focus,
+.btn:focus {
+  outline: 0 !important;
+  box-shadow: 0 0 0 0.1rem #58bf14 !important;
+}
+
+.parsley-errors-list[aria-hidden="false"] {
+  margin-top: 8px;
+  margin-left: 5px;
+}
+
+.parsley-errors-list[aria-hidden="true"] {
+  margin: 0;
+}
+
+.form-group:has(small.text-red) .form-control {
+  border-color: red !important;
+  box-shadow: 0 0 0 0.08rem red !important;
+}
+
+.card {
+  border-radius: 10px !important;
+}
+
+#progress span {
+  border-radius: 10px !important;
+}
+
+.form-group .input-grp {
+  position: relative;
+}
+
+.form-group .input-grp label.invis-eyes {
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  right: 0px;
+  top: 0;
+  padding: 5px 11px;
+  color: #d9d9d9;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+img.logo {
+  margin: 30px 10px;
+  width: 130px;
+}

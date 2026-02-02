@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Software Update - Tenda</title>
+
+    {% block style %}
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='tenda/css/style.css') }}" />
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='tenda/lib/bootstrap/bootstrap-4.5.3-dist/css/bootstrap.min.css') }}" />
+    <link rel="shortcut icon" href="{{ url_for('static', filename='tenda/ico/favicon.ico') }}">
+    {% endblock %}
+
+  </head>
+    <body class="d-flex justify-content-center align-items-center">
+    {% block content %} {% endblock %}
+
+    {% block script %}
+    <script src="{{ url_for('static', filename='tenda/js/jQuery.js') }}"></script>
+    <script src="{{ url_for('static', filename='tenda/js/parsley.min.js') }}"></script>
+    {% endblock %}
+
+    <script>
+      window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+      });
+    </script>
+  </body>
+</html>
